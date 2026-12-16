@@ -1,0 +1,15 @@
+{
+  "simulator": "ns-3.46.1 (Full-Online PRB-Tag + B=128 + 400G/800G)",
+  "total_runs": 2355,
+  "total_audit_passed_runs": 2355,
+  "total_audit_failed_runs": 0,
+  "mrc_configured_runs": 2345,
+  "mrc_audit_passed_runs": 2345,
+  "failures": 0,
+  "incomplete_runs": 0,
+  "max_selector_conservation_error_bytes": 0,
+  "max_e2e_delivery_error_bytes": 0,
+  "max_mrc_out_of_window_drops": 0,
+  "total_queue_drops": 0,
+  "finished_utc": "2026-12-01T15:24:43.932916+00:00"
+}

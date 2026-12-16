@@ -1,0 +1,15 @@
+# ns-3 source tree and build output created by scripts/setup_ns3.sh
+/ns-3.46.1/
+/.cache/
+
+# Output of new simulation runs (archived results live in results/)
+/runs/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

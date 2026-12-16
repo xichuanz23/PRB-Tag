@@ -1,0 +1,10 @@
+{
+  "suite": "S3_B3B4",
+  "generated_utc": "2026-12-14T05:42:20.685920+00:00",
+  "binary_path": "ns-3.46.1/build/scratch/ns3.46.1-prb-mrc-sim-optimized",
+  "binary_sha256": "19164642608a1a67060aab6236334ad60b433ac3fb904f46fb205a65ddf8a513",
+  "lib_sha256": "eae5ab47cb5c58567c4b371946a5ef8c256d7310529c4abd94b207751872aa07",
+  "total_jobs": 80,
+  "passed_jobs": 80,
+  "elapsed_s": 15.72
+}

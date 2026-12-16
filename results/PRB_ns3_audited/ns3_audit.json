@@ -1,0 +1,21 @@
+{
+  "simulator": "ns-3.46.1 (contrib/prb-mrc, optimized, adapted baseline implementations)",
+  "total_runs": 4780,
+  "total_audit_passed_runs": 4780,
+  "total_audit_failed_runs": 0,
+  "mrc_configured_runs": 4720,
+  "mrc_audit_passed_runs": 4720,
+  "legacy_ndp_ablation_runs": 60,
+  "failures": 0,
+  "incomplete_runs": 0,
+  "max_selector_conservation_error_bytes": 0,
+  "max_e2e_delivery_error_bytes": 0,
+  "max_mrc_out_of_window_drops": 0,
+  "total_dup_acks": 811923,
+  "total_dup_nacks": 149,
+  "total_dup_data_pkts": 1060722,
+  "total_queue_drops": 0,
+  "total_blackhole_data_drops": 1479336,
+  "total_blackhole_ctrl_drops": 1513942,
+  "finished_utc": "2026-11-27T15:28:33.171995+00:00"
+}

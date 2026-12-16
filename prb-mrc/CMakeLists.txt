@@ -1,0 +1,22 @@
+build_lib(
+  LIBNAME prb-mrc
+  SOURCE_FILES
+    model/mrc-header.cc
+    model/mrc-net-device.cc
+    model/mrc-switch.cc
+    model/mrc-lb-selector.cc
+    model/mrc-transport.cc
+    model/mrc-topology.cc
+  HEADER_FILES
+    model/mrc-header.h
+    model/mrc-net-device.h
+    model/mrc-switch.h
+    model/mrc-lb-selector.h
+    model/mrc-transport.h
+    model/mrc-topology.h
+  LIBRARIES_TO_LINK
+    ${libcore}
+    ${libnetwork}
+  TEST_SOURCES
+    test/prb-mrc-test-suite.cc
+)
